@@ -1,6 +1,4 @@
-# DPI Topper 3
-
-An open-source add-on board for the Raspberry Pi (Zero/3/4/5) that adds display output, brightness control, touchscreen input, analog inputs, digital inputs, and audio.
+The Topper is an open-source add-on board for the Raspberry Pi (Zero/3/4/5) that adds display output, brightness control, touchscreen input, analog inputs, digital inputs/outputs, and audio.
 
 <table>
   <tr>
@@ -10,3 +8,5 @@ An open-source add-on board for the Raspberry Pi (Zero/3/4/5) that adds display 
     <td><img src="pics/main_image4.webp" alt="Topper 3 Touch"/></td>
   </tr>
 </table>
+
+Use the navigation pane on the right to learn more about the project.
