@@ -2,10 +2,10 @@ The Topper is an open-source add-on board for the Raspberry Pi (Zero/3/4/5) that
 
 <table>
   <tr>
-    <td><img src="pics/main_image1.webp" alt="Topper 3 Board"/></td>
-    <td><img src="pics/main_image2.webp" alt="Topper 3 on Pi 5"/></td>
-    <td><img src="pics/main_image3.webp" alt="Topper 3 on Pi Zero"/></td>
-    <td><img src="pics/main_image4.webp" alt="Topper 3 Touch"/></td>
+    <td><img src="0-home/board.webp" alt="Topper 3 Board"/></td>
+    <td><img src="0-home/main_image2.webp" alt="Topper 3 on Pi 5"/></td>
+    <td><img src="0-home/main_image3.webp" alt="Topper 3 on Pi Zero"/></td>
+    <td><img src="0-home/main_image4.webp" alt="Topper 3 Touch"/></td>
   </tr>
 </table>
 
