@@ -9,4 +9,6 @@ The Topper is an open-source add-on board for the Raspberry Pi (Zero/3/4/5) that
   </tr>
 </table>
 
-Use the navigation pane on the right to learn more about the project.
+**Get a Board:** [othermod.com](https://othermod.com/product/raspberry-pi-dpi-topper-for-40-pin-lcd-24-bit-rgb-888-version/)
+
+**Community & Support:** [Discord](https://discord.gg/V96c3JC) · [YouTube](https://youtube.com/othermod) · [Contact](https://linktr.ee/othermod)
